@@ -1,4 +1,4 @@
-Lists of creatures and objects located in specific instances. Includes difficuly entries, templates used in transform spells, temporary spawned objects and creatures. Any list may be incomplete but contains nearly all or all creatures and objects.
+Lists of creatures and objects located in specific instances. Includes difficuly entries, templates used in transform spells, temporary spawned objects and creatures. Excludes generic triggers spawned in multiple places. Any list may be incomplete but contains nearly all or all creatures and objects.
 Helpful in case you want to update or revisit entire instance. Everything starts from such lists but it's not easy to create them.
 
 First row is creatures, second - objects.
