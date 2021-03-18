@@ -10,14 +10,13 @@ There are multiple different ways how you can visit archived page through web ar
 For example we want to check creature named Isla Starmane, its entry is 18760.
 
 1. Visit http://web.archive.org/
-2. Paste link www.wowhead.com/npc=18760 to search and press Enter
+2. Paste URL ```www.wowhead.com/npc=18760``` to search and press Enter
 3. You will be taken to http://web.archive.org/web/*/www.wowhead.com/npc=18760
 4. As you can see that page was archived multiple times. If you're contributing to 3.3.5 expansion, select year 2010.
-5. Select any archived in 2010 page
-6. For example you will be taken to http://web.archive.org/web/20100928004253/www.wowhead.com/npc=18760
-7. I see nothing useful. You too? Everything is fine. Right-click on page and click on option ```View page source```
-8. You will be taken to ```view-source:http://web.archive.org/web/20100928004253/www.wowhead.com/npc=18760```
-9. Type ctrl+f and type something you are looking for. For example for ```abilities```. Or you can always check for ```Listview```. It contains abilities, loot, quests and other stuff. In case of abilities all abilities will be look like that:
+5. Select any archived in 2010 page. For example you will be taken to http://web.archive.org/web/20100928004253/www.wowhead.com/npc=18760
+6. I see nothing useful. You too? Everything is fine. Right-click on page and click on option ```View page source```
+7. You will be taken to ```view-source:http://web.archive.org/web/20100928004253/www.wowhead.com/npc=18760```
+8. Type ctrl+f and type something you are looking for. For example for ```abilities```. Or you can always check for ```Listview```. It contains abilities, loot, quests and other stuff. In case of abilities all abilities will be look like that:
 
 ```txt
 new Listview({template: 'spell', id: 'abilities', name: LANG.tab_abilities, tabs: tabsRelated, parent: 'lkljbjkb574', visibleCols: ['schools'], hiddenCols: ['reagents', 'skill'], computeDataFunc: Listview.funcBox.initModeFilter, onAfterCreate: Listview.funcBox.addModeIndicator, data: [{"cat":-8,"id":33844,"level":20,"name":"@Entangling Roots","schools":8,modes:{"mode":4}},{"cat":-8,"id":15798,"level":20,"name":"@Moonfire","schools":64,modes:{"mode":4}},{"cat":-8,"id":9739,"level":20,"name":"@Wrath","schools":8,modes:{"mode":4}}]});
