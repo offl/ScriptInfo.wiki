@@ -1,4 +1,4 @@
-#### Enum
+### Enum
 Classic enum version contains original descriptions only if necessary(only if flag is not yet renamed or cannot be renamed right now or if part of original description contains useful info but that part cannot be used in name)
 
 ```cpp
@@ -115,7 +115,7 @@ enum CreatureDifficultyFlags3
 
 ***
 
-#### Markdown
+### Markdown
 Classic wiki version with all original descriptions
 
 **CreatureDifficultyFlags**
@@ -153,3 +153,39 @@ Classic wiki version with all original descriptions
 | 536870912  | 0x20000000 | CREATURE_DIFFICULTYFLAGS_FLOATING                          | Floating <Don't Use>                      | Disables gravity |
 | 1073741824 | 0x40000000 | CREATURE_DIFFICULTYFLAGS_MORE_AUDIBLE                      | More Audible: Caution, Expensive          | CREATURE_TYPE_FLAG_MORE_AUDIBLE |
 | 2147483648 | 0x80000000 | CREATURE_DIFFICULTYFLAGS_LARGE_AOI                         | Large (AOI): Caution, Expensive           | UnitFlags2 0x200000 |
+
+**CreatureDifficultyFlags2**
+| Flag       | Flag       | Name                                                            | Original Description                | Comment |
+| :---       | :----      | :----                                                           | :----                               | :---- |
+| 1          | 0x00000001 | CREATURE_DIFFICULTYFLAGS_2_NO_PET_SCALING                       | No Pet Scaling                      |  |
+| 2          | 0x00000002 | CREATURE_DIFFICULTYFLAGS_2_FORCE_PARTY_MEMBERS_INTO_COMBAT      | Force Raid Combat                   |  |
+| 4          | 0x00000004 | CREATURE_DIFFICULTYFLAGS_2_LOCK_TAPPERS_TO_RAID_ON_DEATH        | Lock Tappers To Raid On Death       |  |
+| 8          | 0x00000008 | CREATURE_DIFFICULTYFLAGS_2_SPELL_ATTACKABLE                     | No Harmful Vertex Coloring          | CREATURE_TYPE_FLAG_SPELL_ATTACKABLE, original description not valid anymore? |
+| 16         | 0x00000010 | CREATURE_DIFFICULTYFLAGS_2_NO_CRUSHING_BLOWS                    | No Crushing Blows                   | CREATURE_FLAG_EXTRA_NO_CRUSHING_BLOWS |
+| 32         | 0x00000020 | CREATURE_DIFFICULTYFLAGS_2_NO_OWNER_THREAT                      | No Owner Threat                     |  |
+| 64         | 0x00000040 | CREATURE_DIFFICULTYFLAGS_2_NO_WOUNDED_SLOWDOWN                  | No Wounded Slowdown                 |  |
+| 128        | 0x00000080 | CREATURE_DIFFICULTYFLAGS_2_USE_CREATOR_BONUSES                  | Use Creator Bonuses                 |  |
+| 256        | 0x00000100 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_FEIGN_DEATH                   | Ignore Feign Death                  | CREATURE_FLAG_EXTRA_GUARD (should be re-named and re-implemented or implemented by new flag) |
+| 512        | 0x00000200 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_SANCTUARY                     | Ignore Sanctuary                    |  |
+| 1024       | 0x00000400 | CREATURE_DIFFICULTYFLAGS_2_ACTION_TRIGGERS_WHILE_CHARMED        | Action Triggers While Charmed       |  |
+| 2048       | 0x00000800 | CREATURE_DIFFICULTYFLAGS_2_INTERACT_WHILE_DEAD                  | Interact While Dead                 | CREATURE_TYPE_FLAG_INTERACT_WHILE_DEAD |
+| 4096       | 0x00001000 | CREATURE_DIFFICULTYFLAGS_2_NO_INTERRUPT_SCHOOL_COOLDOWN         | No Interrupt School Cooldown        |  |
+| 8192       | 0x00002000 | CREATURE_DIFFICULTYFLAGS_2_RETURN_SOUL_SHARD_TO_MASTER_OF_PET   | Return soul shard to master of pet  |  |
+| 16384      | 0x00004000 | CREATURE_DIFFICULTYFLAGS_2_SKIN_WITH_HERBALISM                  | Skin With Herbalism                 | CREATURE_TYPE_FLAG_SKIN_WITH_HERBALISM |
+| 32768      | 0x00008000 | CREATURE_DIFFICULTYFLAGS_2_SKIN_WITH_MINING                     | Skin With Mining                    | CREATURE_TYPE_FLAG_SKIN_WITH_MINING |
+| 65536      | 0x00010000 | CREATURE_DIFFICULTYFLAGS_2_UNK11                                | Alert Content Team on Death         | Original description looks like not valid anymore |
+| 131072     | 0x00020000 | CREATURE_DIFFICULTYFLAGS_2_UNK12                                | Alert Content Team at 90% Health    | Original description looks like not valid anymore |
+| 262144     | 0x00040000 | CREATURE_DIFFICULTYFLAGS_2_ALLOW_MOUNTED_COMBAT                 | Allow Mounted Combat                | CREATURE_TYPE_FLAG_ALLOW_MOUNTED_COMBAT |
+| 524288     | 0x00080000 | CREATURE_DIFFICULTYFLAGS_2_PVP_ENABLING_OOC                     | PvP Enabling OOC                    |  |
+| 1048576    | 0x00100000 | CREATURE_DIFFICULTYFLAGS_2_NO_DEATH_MESSAGE                     | No Death Message                    | CREATURE_TYPE_FLAG_NO_DEATH_MESSAGE |
+| 2097152    | 0x00200000 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_PATHING_FAILURE               | Ignore Pathing Failure              |  |
+| 4194304    | 0x00400000 | CREATURE_DIFFICULTYFLAGS_2_FULL_SPELL_LIST                      | Full Spell List                     |  |
+| 8388608    | 0x00800000 | CREATURE_DIFFICULTYFLAGS_2_DOES_NOT_REDUCE_REPUTATION_FOR_RAIDS | Doesn't Reduce Reputation for raids |  |
+| 16777216   | 0x01000000 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_MISDIRECTION                  | Ignore Misdirection                 |  |
+| 33554432   | 0x02000000 | CREATURE_DIFFICULTYFLAGS_2_HIDE_BODY                            | Hide Body                           | UNIT_FLAG2_HIDE_BODY |
+| 67108864   | 0x04000000 | CREATURE_DIFFICULTYFLAGS_2_SPAWN_DEFENSIVE                      | Spawn Defensive                     |  |
+| 134217728  | 0x08000000 | CREATURE_DIFFICULTYFLAGS_2_SERVER_ONLY                          | Server Only                         |  |
+| 268435456  | 0x10000000 | CREATURE_DIFFICULTYFLAGS_2_CAN_SAFE_FALL                        | No Collision                        |  |
+| 536870912  | 0x20000000 | CREATURE_DIFFICULTYFLAGS_2_CAN_ASSIST                           | Player Can Heal/Buff                | CREATURE_TYPE_FLAG_CAN_ASSIST |
+| 1073741824 | 0x40000000 | CREATURE_DIFFICULTYFLAGS_2_NO_SKILL_GAINS                       | No Skill Gains                      | CREATURE_FLAG_EXTRA_NO_SKILL_GAINS |
+| 2147483648 | 0x80000000 | CREATURE_DIFFICULTYFLAGS_2_NO_PET_BAR                           | No Pet Bar                          | CREATURE_TYPE_FLAG_NO_PET_BAR |
