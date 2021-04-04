@@ -57,8 +57,8 @@ enum CreatureDifficultyFlags2
     CREATURE_DIFFICULTYFLAGS_2_RETURN_SOUL_SHARD_TO_MASTER_OF_PET = 0x00002000,
     CREATURE_DIFFICULTYFLAGS_2_SKIN_WITH_HERBALISM             = 0x00004000, // CREATURE_TYPE_FLAG_SKIN_WITH_HERBALISM
     CREATURE_DIFFICULTYFLAGS_2_SKIN_WITH_MINING                = 0x00008000, // CREATURE_TYPE_FLAG_SKIN_WITH_MINING
-    CREATURE_DIFFICULTYFLAGS_2_UNK11                           = 0x00010000, // Original description(looks like not valid anymore): Alert Content Team on Death
-    CREATURE_DIFFICULTYFLAGS_2_UNK12                           = 0x00020000, // Original description(looks like not valid anymore): Alert Content Team at 90% Health
+    CREATURE_DIFFICULTYFLAGS_2_ALERT_CONTENT_TEAM_ON_DEATH     = 0x00010000,
+    CREATURE_DIFFICULTYFLAGS_2_ALERT_CONTENT_TEAM_AT_90PTC_HEALTH = 0x00020000,
     CREATURE_DIFFICULTYFLAGS_2_ALLOW_MOUNTED_COMBAT            = 0x00040000, // CREATURE_TYPE_FLAG_ALLOW_MOUNTED_COMBAT
     CREATURE_DIFFICULTYFLAGS_2_PVP_ENABLING_OOC                = 0x00080000,
     CREATURE_DIFFICULTYFLAGS_2_NO_DEATH_MESSAGE                = 0x00100000, // CREATURE_TYPE_FLAG_NO_DEATH_MESSAGE
@@ -173,8 +173,8 @@ Classic wiki version with all original descriptions
 | 8192       | 0x00002000 | CREATURE_DIFFICULTYFLAGS_2_RETURN_SOUL_SHARD_TO_MASTER_OF_PET   | Return soul shard to master of pet  |  |
 | 16384      | 0x00004000 | CREATURE_DIFFICULTYFLAGS_2_SKIN_WITH_HERBALISM                  | Skin With Herbalism                 | CREATURE_TYPE_FLAG_SKIN_WITH_HERBALISM |
 | 32768      | 0x00008000 | CREATURE_DIFFICULTYFLAGS_2_SKIN_WITH_MINING                     | Skin With Mining                    | CREATURE_TYPE_FLAG_SKIN_WITH_MINING |
-| 65536      | 0x00010000 | CREATURE_DIFFICULTYFLAGS_2_UNK11                                | Alert Content Team on Death         | Original description looks like not valid anymore |
-| 131072     | 0x00020000 | CREATURE_DIFFICULTYFLAGS_2_UNK12                                | Alert Content Team at 90% Health    | Original description looks like not valid anymore |
+| 65536      | 0x00010000 | CREATURE_DIFFICULTYFLAGS_2_ALERT_CONTENT_TEAM_ON_DEATH          | Alert Content Team on Death         |  |
+| 131072     | 0x00020000 | CREATURE_DIFFICULTYFLAGS_2_ALERT_CONTENT_TEAM_AT_90PTC_HEALTH   | Alert Content Team at 90% Health    |  |
 | 262144     | 0x00040000 | CREATURE_DIFFICULTYFLAGS_2_ALLOW_MOUNTED_COMBAT                 | Allow Mounted Combat                | CREATURE_TYPE_FLAG_ALLOW_MOUNTED_COMBAT |
 | 524288     | 0x00080000 | CREATURE_DIFFICULTYFLAGS_2_PVP_ENABLING_OOC                     | PvP Enabling OOC                    |  |
 | 1048576    | 0x00100000 | CREATURE_DIFFICULTYFLAGS_2_NO_DEATH_MESSAGE                     | No Death Message                    | CREATURE_TYPE_FLAG_NO_DEATH_MESSAGE |
