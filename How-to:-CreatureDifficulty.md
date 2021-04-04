@@ -189,3 +189,39 @@ Classic wiki version with all original descriptions
 | 536870912  | 0x20000000 | CREATURE_DIFFICULTYFLAGS_2_CAN_ASSIST                           | Player Can Heal/Buff                | CREATURE_TYPE_FLAG_CAN_ASSIST |
 | 1073741824 | 0x40000000 | CREATURE_DIFFICULTYFLAGS_2_NO_SKILL_GAINS                       | No Skill Gains                      | CREATURE_FLAG_EXTRA_NO_SKILL_GAINS |
 | 2147483648 | 0x80000000 | CREATURE_DIFFICULTYFLAGS_2_NO_PET_BAR                           | No Pet Bar                          | CREATURE_TYPE_FLAG_NO_PET_BAR |
+
+**CreatureDifficultyFlags3**
+| Flag       | Flag       | Name                                                            | Original Description                | Comment |
+| :---       | :----      | :----                                                           | :----                               | :---- |
+| 1          | 0x00000001 | CREATURE_DIFFICULTYFLAGS_3_NO_DAMAGE_HISTORY                 | No Damage History                                     |  |
+| 2          | 0x00000002 | CREATURE_DIFFICULTYFLAGS_3_DONT_PVP_ENABLE_OWNER             | Don't PvP Enable Owner                                |  |
+| 4          | 0x00000004 | CREATURE_DIFFICULTYFLAGS_3_DO_NOT_FADE_IN                    | Don't Fade In                                         | UNIT_FLAG2_DO_NOT_FADE_IN |
+| 8          | 0x00000008 | CREATURE_DIFFICULTYFLAGS_3_MASK_UID                          | Non-Unique In Combat Log                              | CREATURE_TYPE_FLAG_MASK_UID |
+| 16         | 0x00000010 | CREATURE_DIFFICULTYFLAGS_3_SKIN_WITH_ENGINEERING             | Skin With Engineering                                 | CREATURE_TYPE_FLAG_SKIN_WITH_ENGINEERING |
+| 32         | 0x00000020 | CREATURE_DIFFICULTYFLAGS_3_NO_AGGRO_ON_LEASH                 | No Aggro On Leash                                     |  |
+| 64         | 0x00000040 | CREATURE_DIFFICULTYFLAGS_3_NO_FRIENDLY_AREA_AURAS            | No Friendly Area Auras                                |  |
+| 128        | 0x00000080 | CREATURE_DIFFICULTYFLAGS_3_EXTENDED_CORPSE_DURATION          | Extended Corpse Duration                              |  |
+| 256        | 0x00000100 | CREATURE_DIFFICULTYFLAGS_3_CANNOT_SWIM                       | Can't Swim                                            | UNIT_FLAG_CANNOT_SWIM |
+| 512        | 0x00000200 | CREATURE_DIFFICULTYFLAGS_3_TAMEABLE_EXOTIC                   | Tameable (Exotic)                                     | CREATURE_TYPE_FLAG_TAMEABLE_EXOTIC |
+| 1024       | 0x00000400 | CREATURE_DIFFICULTYFLAGS_3_GIGANTIC_AOI                      | Gigantic (AOI): Caution, Expensive                    | Since MoP, creatures with that flag have UnitFlags2 0x400000 |
+| 2048       | 0x00000800 | CREATURE_DIFFICULTYFLAGS_3_INFINITE_AOI                      | Infinite (AOI): Caution, Expensive                    | Since MoP, creatures with that flag have UnitFlags2 0x40000000 |
+| 4096       | 0x00001000 | CREATURE_DIFFICULTYFLAGS_3_WATERWALKING                      | Cannot Penetrate Water                                |  |
+| 8192       | 0x00002000 | CREATURE_DIFFICULTYFLAGS_3_NO_NAME_PLATE                     | No Name Plate                                         | CREATURE_TYPE_FLAG_NO_NAME_PLATE |
+| 16384      | 0x00004000 | CREATURE_DIFFICULTYFLAGS_3_CHECKS_LIQUIDS                    | Checks Liquids: Caution, Expensive                    |  |
+| 32768      | 0x00008000 | CREATURE_DIFFICULTYFLAGS_3_NO_THREAT_FEEDBACK                | No Threat Feedback                                    |  |
+| 65536      | 0x00010000 | CREATURE_DIFFICULTYFLAGS_3_USE_MODEL_COLLISION_SIZE          | Use Model Collision Size (TALK TO A PROGRAMMER FIRST) | CREATURE_TYPE_FLAG_USE_MODEL_COLLISION_SIZE |
+| 131072     | 0x00020000 | CREATURE_DIFFICULTYFLAGS_3_ATTACKER_IGNORES_FACING           | Attacker Ignores Facing                               | In 3.3.5 used only by Rocket Propelled Warhead |
+| 262144     | 0x00040000 | CREATURE_DIFFICULTYFLAGS_3_ALLOW_INTERACTION_WHILE_IN_COMBAT | Allow Interaction While in Combat                     | CREATURE_TYPE_FLAG_ALLOW_INTERACTION_WHILE_IN_COMBAT |
+| 524288     | 0x00080000 | CREATURE_DIFFICULTYFLAGS_3_SPELL_CLICK_FOR_PARTY_ONLY        | Spell Click for Party Only                            |  |
+| 1048576    | 0x00100000 | CREATURE_DIFFICULTYFLAGS_3_FACTION_LEADER                    | Faction Leader                                        |  |
+| 2097152    | 0x00200000 | CREATURE_DIFFICULTYFLAGS_3_IMMUNE_TO_PLAYER_BUFFS            | Immune to Player Buffs                                |  |
+| 4194304    | 0x00400000 | CREATURE_DIFFICULTYFLAGS_3_COLLIDE_WITH_MISSILES             | Collide With Missiles                                 | CREATURE_TYPE_FLAG_COLLIDE_WITH_MISSILES |
+| 8388608    | 0x00800000 | CREATURE_DIFFICULTYFLAGS_3_CAN_BE_MULTITAPPED                | Do Not Tap (Credit to threat list)                    |  |
+| 16777216   | 0x01000000 | CREATURE_DIFFICULTYFLAGS_3_DO_NOT_PLAY_MOUNTED_ANIMATIONS    | Disable Dodge, Parry and Block Animations             | CREATURE_TYPE_FLAG_DO_NOT_PLAY_MOUNTED_ANIMATIONS |
+| 33554432   | 0x02000000 | CREATURE_DIFFICULTYFLAGS_3_CANNOT_TURN                       | Cannot Turn                                           | UNIT_FLAG2_CANNOT_TURN |
+| 67108864   | 0x04000000 | CREATURE_DIFFICULTYFLAGS_3_ENEMY_CHECK_IGNORES_LOS           | Enemy Check Ignores Line of Sight                     |  |
+| 134217728  | 0x08000000 | CREATURE_DIFFICULTYFLAGS_3_FOREVER_CORPSE_DURATION           | Forever Corpse Duration (7 days)                      | 7 days |
+| 268435456  | 0x10000000 | CREATURE_DIFFICULTYFLAGS_3_KOLOGARN_3D_PATHING               | Pets attack with 3d pathing (Kologarn)                |  |
+| 536870912  | 0x20000000 | CREATURE_DIFFICULTYFLAGS_3_IS_LINK_ALL                       | LinkAll flag (TALK TO A PROGRAMMER FIRST)             | CREATURE_TYPE_FLAG_IS_LINK_ALL |
+| 1073741824 | 0x40000000 | CREATURE_DIFFICULTYFLAGS_3_AI_CAN_AUTO_TAKEOFF_IN_COMBAT     | AI Can Auto Takeoff in Combat                         |  |
+| 2147483648 | 0x80000000 | CREATURE_DIFFICULTYFLAGS_3_AI_CAN_AUTO_LAND_IN_COMBAT        | AI Can Auto Land in Combat                            |  |
