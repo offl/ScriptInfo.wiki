@@ -24,7 +24,7 @@ enum CreatureDifficultyFlags
     CREATURE_DIFFICULTYFLAGS_COMBAT_PING                       = 0x00020000,
     CREATURE_DIFFICULTYFLAGS_WATER_BOUND                       = 0x00040000, // Original description: Aquatic (aka Water Only)
     CREATURE_DIFFICULTYFLAGS_CAN_PENETRATE_WATER               = 0x00080000, // Original description: Amphibious
-    CREATURE_DIFFICULTYFLAGS_NO_MELEE                          = 0x00100000, // Original description: No Melee (Flee)
+    CREATURE_DIFFICULTYFLAGS_NO_MELEE_FLEE                     = 0x00100000, // Prevents melee(does not prevent chasing, does not make creature passive). Not sure what 'Flee' means but another flag is named NO_MELEE_APPROACH
     CREATURE_DIFFICULTYFLAGS_VISIBLE_TO_GHOSTS                 = 0x00200000, // CREATURE_TYPE_FLAG_VISIBLE_TO_GHOSTS
     CREATURE_DIFFICULTYFLAGS_PVP_ENABLING                      = 0x00400000,
     CREATURE_DIFFICULTYFLAGS_DO_NOT_PLAY_WOUND_PARRY_ANIMATION = 0x00800000, // CREATURE_TYPE_FLAG_DO_NOT_PLAY_WOUND_PARRY_ANIMATION, original description: Do Not Play Wound Anim
@@ -141,7 +141,7 @@ Classic wiki version with all original descriptions
 | 131072     | 0x00020000 | CREATURE_DIFFICULTYFLAGS_COMBAT_PING                       | Combat Ping                               |  |
 | 262144     | 0x00040000 | CREATURE_DIFFICULTYFLAGS_WATER_BOUND                       | Aquatic (aka Water Only)                  |  |
 | 524288     | 0x00080000 | CREATURE_DIFFICULTYFLAGS_CAN_PENETRATE_WATER               | Amphibious                                |  |
-| 1048576    | 0x00100000 | CREATURE_DIFFICULTYFLAGS_NO_MELEE                          | No Melee (Flee)                           |  |
+| 1048576    | 0x00100000 | CREATURE_DIFFICULTYFLAGS_NO_MELEE_FLEE                     | No Melee (Flee)                           | Prevents melee(does not prevent chasing, does not make creature passive). Not sure what 'Flee' means but another flag is named NO_MELEE_APPROACH |
 | 2097152    | 0x00200000 | CREATURE_DIFFICULTYFLAGS_VISIBLE_TO_GHOSTS                 | Visible to Ghosts                         | CREATURE_TYPE_FLAG_VISIBLE_TO_GHOSTS |
 | 4194304    | 0x00400000 | CREATURE_DIFFICULTYFLAGS_PVP_ENABLING                      | PvP Enabling                              |  |
 | 8388608    | 0x00800000 | CREATURE_DIFFICULTYFLAGS_DO_NOT_PLAY_WOUND_PARRY_ANIMATION | Do Not Play Wound Anim                    | CREATURE_TYPE_FLAG_DO_NOT_PLAY_WOUND_PARRY_ANIMATION |
