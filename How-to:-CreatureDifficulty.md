@@ -191,8 +191,8 @@ Classic wiki version with all original descriptions
 | 2147483648 | 0x80000000 | CREATURE_DIFFICULTYFLAGS_2_NO_PET_BAR                           | No Pet Bar                          | CREATURE_TYPE_FLAG_NO_PET_BAR |
 
 **CreatureDifficultyFlags3**
-| Flag       | Flag       | Name                                                            | Original Description                | Comment |
-| :---       | :----      | :----                                                           | :----                               | :---- |
+| Flag       | Flag       | Name                                                         | Original Description                                  | Comment |
+| :---       | :----      | :----                                                        | :----                                                 | :---- |
 | 1          | 0x00000001 | CREATURE_DIFFICULTYFLAGS_3_NO_DAMAGE_HISTORY                 | No Damage History                                     |  |
 | 2          | 0x00000002 | CREATURE_DIFFICULTYFLAGS_3_DONT_PVP_ENABLE_OWNER             | Don't PvP Enable Owner                                |  |
 | 4          | 0x00000004 | CREATURE_DIFFICULTYFLAGS_3_DO_NOT_FADE_IN                    | Don't Fade In                                         | UNIT_FLAG2_DO_NOT_FADE_IN |
