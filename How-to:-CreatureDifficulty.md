@@ -49,7 +49,7 @@ enum CreatureDifficultyFlags2
     CREATURE_DIFFICULTYFLAGS_2_NO_OWNER_THREAT                 = 0x00000020,
     CREATURE_DIFFICULTYFLAGS_2_NO_WOUNDED_SLOWDOWN             = 0x00000040,
     CREATURE_DIFFICULTYFLAGS_2_USE_CREATOR_BONUSES             = 0x00000080,
-    CREATURE_DIFFICULTYFLAGS_2_IGNORE_FEIGN_DEATH              = 0x00000100, // CREATURE_FLAG_EXTRA_GUARD (should be re-named and re-implemented or implemented by new flag)
+    CREATURE_DIFFICULTYFLAGS_2_IGNORE_FEIGN_DEATH              = 0x00000100, // CREATURE_FLAG_EXTRA_IGNORE_FEIGN_DEATH
     CREATURE_DIFFICULTYFLAGS_2_IGNORE_SANCTUARY                = 0x00000200,
     CREATURE_DIFFICULTYFLAGS_2_ACTION_TRIGGERS_WHILE_CHARMED   = 0x00000400,
     CREATURE_DIFFICULTYFLAGS_2_INTERACT_WHILE_DEAD             = 0x00000800, // CREATURE_TYPE_FLAG_INTERACT_WHILE_DEAD
@@ -202,7 +202,7 @@ Classic wiki version with all original descriptions
 | 32         | 0x00000020 | CREATURE_DIFFICULTYFLAGS_2_NO_OWNER_THREAT                      | No Owner Threat                     |  |
 | 64         | 0x00000040 | CREATURE_DIFFICULTYFLAGS_2_NO_WOUNDED_SLOWDOWN                  | No Wounded Slowdown                 |  |
 | 128        | 0x00000080 | CREATURE_DIFFICULTYFLAGS_2_USE_CREATOR_BONUSES                  | Use Creator Bonuses                 |  |
-| 256        | 0x00000100 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_FEIGN_DEATH                   | Ignore Feign Death                  | CREATURE_FLAG_EXTRA_GUARD (should be re-named and re-implemented or implemented by new flag) |
+| 256        | 0x00000100 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_FEIGN_DEATH                   | Ignore Feign Death                  | CREATURE_FLAG_EXTRA_IGNORE_FEIGN_DEATH |
 | 512        | 0x00000200 | CREATURE_DIFFICULTYFLAGS_2_IGNORE_SANCTUARY                     | Ignore Sanctuary                    |  |
 | 1024       | 0x00000400 | CREATURE_DIFFICULTYFLAGS_2_ACTION_TRIGGERS_WHILE_CHARMED        | Action Triggers While Charmed       |  |
 | 2048       | 0x00000800 | CREATURE_DIFFICULTYFLAGS_2_INTERACT_WHILE_DEAD                  | Interact While Dead                 | CREATURE_TYPE_FLAG_INTERACT_WHILE_DEAD |
