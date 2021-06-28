@@ -46,8 +46,12 @@ If you need to check something multiple times, you can try this method:
 
 ## Allakhazam
 
-TO-DO
+To visit page with creatures: https://web.archive.org/web/20080418071511/http://wow.allakhazam.com/db/mob.html?wmob=18794
+
+To visit page with items: https://web.archive.org/web/20080430233019/http://wow.allakhazam.com/db/item.html?witem=30809
 
 ## Thottbot
 
-TO-DO
+To visit page with creatures: https://web.archive.org/web/20080327073121/http://thottbot.com/c18794
+
+To visit page with items: https://web.archive.org/web/20080327083111/http://thottbot.com/i30809
